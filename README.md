@@ -63,3 +63,12 @@ ai-governance-regulatory-spectrum-v1-3/
 │
 └── docs/
     └── methodological annex and supporting documentation
+
+```
+
+
+## Zenodo archive and academic citation
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24894006.svg)](https://doi.org/10.5281/zenodo.24894006)
+
+Archontas, N. (2026). *Regulatory Spectrum — Comparative EU–US AI Governance Artefact v1.3* (Version 1.3) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24894006
